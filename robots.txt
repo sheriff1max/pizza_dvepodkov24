@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pizza-dvepodkov24.ru/sitemap.xml

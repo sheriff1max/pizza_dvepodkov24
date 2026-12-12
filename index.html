@@ -3,10 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Две Подковы — пиццерия</title>
-<meta name="description" content="Пиццерия «Две Подковы»: пицца на тонком тесте, картофель фри и наггетсы. Меню, фото и контакты.">
+<title>Пиццерия «Две Подковы» — пицца, фри и наггетсы</title>
+<meta name="description" content="Пиццерия «Две Подковы»: пицца пепперони, сырная и ветчина-ананас на тонком тесте, картофель фри и наггетсы. Меню, фотографии, телефон и соцсети.">
+<meta name="keywords" content="пиццерия, пицца, две подковы, пепперони, сырная пицца, картофель фри, наггетсы, меню">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Пиццерия «Две Подковы»">
+<!-- SEO: замените USERNAME на свой логин GitHub (или весь адрес — на свой домен).
+     Тот же адрес должен быть в og:url, og:image, twitter:image, JSON-LD, robots.txt и sitemap.xml -->
+<link rel="canonical" href="https://pizza-dvepodkov24.ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Две Подковы">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Пиццерия «Две Подковы»">
+<meta property="og:description" content="Пепперони, сырная, ветчина и ананас, фри и наггетсы. Меню, фото и контакты.">
+<meta property="og:url" content="https://pizza-dvepodkov24.ru/">
+<meta property="og:image" content="https://pizza-dvepodkov24.ru/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Пицца и фирменная коробка пиццерии «Две Подковы»">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Пиццерия «Две Подковы»">
+<meta name="twitter:description" content="Пицца и горячие закуски. Меню, фото и контакты.">
+<meta name="twitter:image" content="https://pizza-dvepodkov24.ru/images/og.jpg">
+<link rel="preload" as="image" href="images/cover.jpg" fetchpriority="high">
+<!-- Подтверждение прав в Яндекс Вебмастере и Google Search Console: раскомментируйте и вставьте коды
+<meta name="yandex-verification" content="ВАШ_КОД">
+<meta name="google-site-verification" content="ВАШ_КОД"> -->
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23b4552d" d="M5 2C3.5 5 2.5 8.5 2.5 12c0 6 4 10 9.5 10s9.5-4 9.5-10c0-3.5-1-7-2.5-10h-4.2c1.6 3 2.7 6.5 2.7 10 0 3.8-2.2 6-5.5 6s-5.5-2.2-5.5-6c0-3.5 1.1-7 2.7-10Z"/></svg>'>
+<!-- Микроразметка Schema.org: замените USERNAME, телефон, адрес, ссылки и цены на реальные (синхронно с меню на странице) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://pizza-dvepodkov24.ru/#restaurant",
+  "name": "Две Подковы",
+  "description": "Пиццерия: пицца, картофель фри и наггетсы.",
+  "url": "https://pizza-dvepodkov24.ru/",
+  "image": [
+    "https://pizza-dvepodkov24.ru/images/cover.jpg",
+    "https://pizza-dvepodkov24.ru/images/pepperoni.jpg"
+  ],
+  "telephone": "+79504164050",
+  "priceRange": "150–800 ₽",
+  "servesCuisine": ["Пицца", "Закуски"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "RU",
+    "addressLocality": "Красноярск",
+    "streetAddress": "улица Академика Вавилова, 1 с10"
+  },
+  "sameAs": ["https://max.ru/channel_pizza_dvepodkov24", "https://vk.ru/pizza_dvepodkov24", "https://t.me/pizza_dvepodkov24", "https://yandex.ru/profile/77552875208"],
+  "hasMenu": {
+    "@type": "Menu",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Пицца",
+        "hasMenuItem": [
+          {"@type": "MenuItem", "name": "Пепперони", "description": "Диаметр 35 см. Состав: сыр, пепперони, соус томатный", "offers": {"@type": "Offer", "price": "600", "priceCurrency": "RUB"}},
+          {"@type": "MenuItem", "name": "Гавайская", "description": "Диаметр 35 см. Состав: ветчина, маслины, ананас, сыр", "offers": {"@type": "Offer", "price": "600", "priceCurrency": "RUB"}},
+          {"@type": "MenuItem", "name": "Три сыра", "description": "Диаметр 35 см. Состав: сыр пармезан, моцарелла, тильзитер, чесночный соус", "offers": {"@type": "Offer", "price": "680", "priceCurrency": "RUB"}}
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Закуски",
+        "hasMenuItem": [
+          {"@type": "MenuItem", "name": "Картофель фри", "description": "Золотистый и хрустящий, 150 г, идёт без соуса", "offers": {"@type": "Offer", "price": "130", "priceCurrency": "RUB"}},
+          {"@type": "MenuItem", "name": "Наггетсы", "description": "В хрустящей панировке, 120 г, идёт без соуса", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "RUB"}}
+        ]
+      }
+    ]
+  }
+}
+</script>
 <style>
 :root{--bg:#f6f1e7;--ink:#2c2016;--mut:#7d6f60;--acc:#b4552d;--card:#fffdf8;--line:#e5dcc9}
 *{box-sizing:border-box;margin:0}
@@ -75,7 +146,7 @@ a{color: #853c00;}
   <img src="images/cover.jpg" alt="Пицца и коробка пиццерии «Две Подковы»" fetchpriority="high">
   <div class="hero-text">
     <h1>Две Подковы</h1>
-    <p>Пицца на тонком тесте и горячие закуски — на удачу и с аппетитом</p>
+    <p>Пицца, горячие закуски и напитки</p>
     <a class="btn" href="#menu">Смотреть меню</a>
   </div>
 </section>
