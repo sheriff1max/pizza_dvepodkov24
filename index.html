@@ -31,6 +31,13 @@
 <meta name="google-site-verification" content="ВАШ_КОД"> -->
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23b4552d" d="M5 2C3.5 5 2.5 8.5 2.5 12c0 6 4 10 9.5 10s9.5-4 9.5-10c0-3.5-1-7-2.5-10h-4.2c1.6 3 2.7 6.5 2.7 10 0 3.8-2.2 6-5.5 6s-5.5-2.2-5.5-6c0-3.5 1.1-7 2.7-10Z"/></svg>'>
+<!-- Favicon реальными файлами: поисковики не индексируют data-URI. Размеры PNG кратны 48px — требование Google -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- Микроразметка Schema.org: замените USERNAME, телефон, адрес, ссылки и цены на реальные (синхронно с меню на странице) -->
 <script type="application/ld+json">
 {
@@ -83,7 +90,7 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-h1,h2,h3,.logo,.phone{font-family:Georgia,"Times New Roman",serif}
+h1,h2,h3,h4,.logo,.phone{font-family:Georgia,"Times New Roman",serif}
 img{display:block;max-width:100%}
 .top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:rgba(246,241,231,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
@@ -109,7 +116,7 @@ h2{font-size:clamp(28px,4vw,36px);text-align:center;margin-bottom:30px}
 .card h3{font-size:20px}
 .card p{color:var(--mut);font-size:14px;flex:1}
 .price{font-weight:700;color:var(--acc);font-size:18px}
-#about p{max-width:720px;margin:0 auto 14px;text-align:justify;color:#4c4034}
+p{max-width:720px;margin:0 auto 14px;text-align:justify;color:#4c4034;font-family:'Helvetica Neue','Arial',sans-serif;line-height:2;}
 .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;cursor:zoom-in;transition:transform .25s}
 .gal img:hover{transform:scale(1.02)}
 #contacts{text-align:center}
@@ -146,7 +153,8 @@ a{color: #853c00;}
   <img src="images/cover.jpg" alt="Пицца и коробка пиццерии «Две Подковы»" fetchpriority="high">
   <div class="hero-text">
     <h1>Две Подковы</h1>
-    <p>Пицца, горячие закуски и напитки</p>
+    <h4>Пицца, горячие закуски и напитки</h4>
+    <br>
     <a class="btn" href="#menu">Смотреть меню</a>
   </div>
 </section>
@@ -154,11 +162,11 @@ a{color: #853c00;}
 <main>
 <section id="about">
   <h2>О нас</h2>
-  <p><b>«Две Подковы»</b> — маленькая пиццерия с большим характером. Каждое утро мы замешиваем тесто, берём свежие овощи, вкусный сыры и мясные деликатесы, а выпекаем пиццу до золотистой корочки.</p>
+  <p><b>«Две Подковы»</b> — маленькая пиццерия, открытая в декабре 2026 года. Уже сегодня у нас меню состоит из 10+ позиций, приготовленных собственными руками. Приходите в гости!</p>
   <p>Время работы: <b>11:00 - 20:00 (пн-вс)</b></p>
   <p>Мы на карте: <a href="https://yandex.ru/profile/77552875208">Красноярск, ул. Академика Вавилова 1, стр. 10</a></p>
   <p><a href="https://eda.yandex.ru/r/picceria_dve_podkovy_restaurant">Яндекс-доставка</a></p>
-  <p>Часто проводим <b>акции и скидки до 15%</b></p>
+  <p>Проводим <b>акции и скидки до 15%</b></p>
   <p>Номер для предзаказа/вопросов: <b>+7-950-416-40-50 (с 9:00 до 19:30, пн-вс)</b></p>
 </section>
 
@@ -179,7 +187,8 @@ a{color: #853c00;}
   <h2>Контакты</h2>
   <!-- Замените номер телефона и ссылки соцсетей на свои -->
   <a class="phone" href="tel:+79000000000">+7 (950) 416-40-50</a>
-  <p>(с 9:00 до 19:30, пн-вс)</p>
+  <h5>(с 9:00 до 19:30, пн-вс)</h5>
+  <br>
   <div class="socials">
     <a href="https://max.ru/channel_pizza_dvepodkov24" target="_blank" rel="noopener">MAX</a>
     <a href="https://vk.ru/pizza_dvepodkov24" target="_blank" rel="noopener">VK</a>
