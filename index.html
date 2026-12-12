@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Две Подковы — пиццерия</title>
+<meta name="description" content="Пиццерия «Две Подковы»: пицца на тонком тесте, картофель фри и наггетсы. Меню, фото и контакты.">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23b4552d" d="M5 2C3.5 5 2.5 8.5 2.5 12c0 6 4 10 9.5 10s9.5-4 9.5-10c0-3.5-1-7-2.5-10h-4.2c1.6 3 2.7 6.5 2.7 10 0 3.8-2.2 6-5.5 6s-5.5-2.2-5.5-6c0-3.5 1.1-7 2.7-10Z"/></svg>'>
+<style>
+:root{--bg:#f6f1e7;--ink:#2c2016;--mut:#7d6f60;--acc:#b4552d;--card:#fffdf8;--line:#e5dcc9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo,.phone{font-family:Georgia,"Times New Roman",serif}
+img{display:block;max-width:100%}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:rgba(246,241,231,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo svg{color:var(--acc);flex:none}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--mut);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--acc)}
+.hero{position:relative;min-height:min(78vh,640px);display:grid;place-items:center;text-align:center;color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,18,8,.25),rgba(30,18,8,.68))}
+.hero-text{position:relative;z-index:1;padding:48px 20px;max-width:680px}
+.hero h1{font-size:clamp(42px,7vw,72px);letter-spacing:1px;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.hero p{margin:12px 0 26px;font-size:clamp(16px,2.5vw,20px)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:13px 30px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.12)}
+main{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;scroll-margin-top:76px}
+h2{font-size:clamp(28px,4vw,36px);text-align:center;margin-bottom:30px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(60,40,20,.09);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:20px}
+.card p{color:var(--mut);font-size:14px;flex:1}
+.price{font-weight:700;color:var(--acc);font-size:18px}
+#about p{max-width:720px;margin:0 auto 14px;text-align:justify;color:#4c4034}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;cursor:zoom-in;transition:transform .25s}
+.gal img:hover{transform:scale(1.02)}
+#contacts{text-align:center}
+.phone{display:inline-block;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--ink);text-decoration:none}
+.phone:hover{color:var(--acc)}
+.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.socials a{padding:10px 24px;border:1.5px solid var(--acc);color:var(--acc);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.socials a:hover{background:var(--acc);color:#fff}
+footer{padding:28px 20px;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,900px);cursor:zoom-out}
+dialog::backdrop{background:rgba(20,12,5,.82)}
+dialog img{width:100%;max-height:88vh;object-fit:contain;border-radius:10px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){
+  .top{flex-direction:column;gap:6px;padding:10px 14px}
+  nav{gap:14px;justify-content:center}
+  section{padding:42px 0;scroll-margin-top:96px}
+  .hero{min-height:62vh}
+  .menu{grid-template-columns:1fr}
+}
+a{color: #853c00;}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2C3.5 5 2.5 8.5 2.5 12c0 6 4 10 9.5 10s9.5-4 9.5-10c0-3.5-1-7-2.5-10h-4.2c1.6 3 2.7 6.5 2.7 10 0 3.8-2.2 6-5.5 6s-5.5-2.2-5.5-6c0-3.5 1.1-7 2.7-10Z"/></svg>Две Подковы</a>
+  <nav>
+    <a href="#about">О нас</a><a href="#menu">Меню</a><a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="images/cover.jpg" alt="Пицца и коробка пиццерии «Две Подковы»" fetchpriority="high">
+  <div class="hero-text">
+    <h1>Две Подковы</h1>
+    <p>Пицца на тонком тесте и горячие закуски — на удачу и с аппетитом</p>
+    <a class="btn" href="#menu">Смотреть меню</a>
+  </div>
+</section>
+
+<main>
+<section id="about">
+  <h2>О нас</h2>
+  <p><b>«Две Подковы»</b> — маленькая пиццерия с большим характером. Каждое утро мы замешиваем тесто, берём свежие овощи, вкусный сыры и мясные деликатесы, а выпекаем пиццу до золотистой корочки.</p>
+  <p>Время работы: <b>11:00 - 20:00 (пн-вс)</b></p>
+  <p>Мы на карте: <a href="https://yandex.ru/profile/77552875208">Красноярск, ул. Академика Вавилова 1, стр. 10</a></p>
+  <p><a href="https://eda.yandex.ru/r/picceria_dve_podkovy_restaurant">Яндекс-доставка</a></p>
+  <p>Часто проводим <b>акции и скидки до 15%</b></p>
+  <p>Номер для предзаказа/вопросов: <b>+7-950-416-40-50 (с 9:00 до 19:30, пн-вс)</b></p>
+</section>
+
+<section id="menu">
+  <h2>Меню</h2>
+  <p>Полное меню с ценами смотрите в <a href="https://eda.yandex.ru/r/picceria_dve_podkovy_restaurant">Яндекс-доставке</a> (самовывоз дешевле на ~10-25%)<br><br></p>
+  <!-- Цены — примеры, замените на свои -->
+  <div class="grid menu">
+    <article class="card"><img src="images/pepperoni.jpg" alt="Пицца Пепперони" loading="lazy"><div class="card-b"><h3>Пепперони</h3><p>Диаметр 35 см. Состав: сыр, пепперони, соус томатный</p></div></article>
+    <article class="card"><img src="images/hawaiian.jpg" alt="Пицца Ветчина и ананас" loading="lazy"><div class="card-b"><h3>Гавайская</h3><p>Диаметр 35 см. Состав: ветчина, маслины, ананас, сыр</p></div></article>
+    <article class="card"><img src="images/cheese.jpg" alt="Сырная пицца" loading="lazy"><div class="card-b"><h3>Три сыра</h3><p>Диаметр 35 см. Состав: сыр пармезан, моцарелла, тильзитер, чесночный соус</p></div></article>
+    <article class="card"><img src="images/fries.jpg" alt="Картофель фри с соусом" loading="lazy"><div class="card-b"><h3>Картофель фри</h3><p>Золотистый и хрустящий, 150 г, идёт без соуса</p></div></article>
+    <article class="card"><img src="images/nuggets.jpg" alt="Наггетсы с соусом" loading="lazy"><div class="card-b"><h3>Наггетсы</h3><p>В хрустящей панировке, 120 г, идёт без соуса.</p></div></article>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <!-- Замените номер телефона и ссылки соцсетей на свои -->
+  <a class="phone" href="tel:+79000000000">+7 (950) 416-40-50</a>
+  <p>(с 9:00 до 19:30, пн-вс)</p>
+  <div class="socials">
+    <a href="https://max.ru/channel_pizza_dvepodkov24" target="_blank" rel="noopener">MAX</a>
+    <a href="https://vk.ru/pizza_dvepodkov24" target="_blank" rel="noopener">VK</a>
+    <a href="https://t.me/pizza_dvepodkov24" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://yandex.ru/profile/77552875208" target="_blank" rel="noopener">Яндекс Карты</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Пиццерия «Две Подковы» · Две подковы — на счастье</footer>
+
+<dialog id="lb"><img alt=""></dialog>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gal img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.showModal()}));
+lb.addEventListener('click',()=>lb.close());
+</script>
+</body>
+</html>
